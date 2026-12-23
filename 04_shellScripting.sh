@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-x="Nimra"
+x="ruhaab"
 y=1
 echo "Hello $x"
 read -r -p "Enter your department: " dept
